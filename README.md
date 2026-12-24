@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for bank officers and branch operations staff. Two equal columns sit under the header: education, compliance and training modules, skills and languages on the left, and the profile, experience and awards on the right. Light mauve headings in a clean sans over a classic serif body, and the header closes up neatly when the photo is hidden.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for bank officers and branch operations staff.
+
+## Keywords
+
+Vault resume template, Vault resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
